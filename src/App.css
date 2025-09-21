@@ -1,0 +1,85 @@
+.App {
+  text-align: center;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px;
+  background: linear-gradient(135deg, #e0f7fa, #fce4ec);
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.movie-list h1 {
+  color: #2c3e50;
+  font-size: 2.5em;
+  margin-bottom: 25px;
+}
+
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.movie-card {
+  transition: transform 0.3s ease;
+}
+
+.card-link {
+  text-decoration: none;
+  display: block;
+}
+
+.card-content {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 15px;
+  padding: 20px;
+  color: #2c3e50;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.card-content:hover {
+  transform: translateY(-8px) scale(1.05);
+  background: rgba(255, 255, 255, 0.4);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.25);
+}
+
+.card-content h3 {
+  margin: 0 0 12px 0;
+  font-size: 1.4em;
+  color: #34495e;
+}
+
+.card-content p {
+  margin: 6px 0;
+  font-size: 0.95em;
+  color: #555;
+}
+
+.movie-details {
+  text-align: left;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  margin-top: 25px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.movie-details h1 {
+  margin-bottom: 15px;
+  color: #2c3e50;
+}
+
+a {
+  color: #e91e63;
+  font-weight: bold;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: #c2185b;
+  text-decoration: underline;
+}
